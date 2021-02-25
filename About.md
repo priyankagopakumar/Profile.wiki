@@ -1,0 +1,1 @@
+I created this mobile app to showcase some of the basic iOS skills that I have, and in the process also mention something about myself. I am treating this as a web portfolio equivalent for a mobile developer. Some of the other apps I've developed professionally belong to the company I worked as and so cannot be claimed as being my own. 
